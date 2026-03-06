@@ -30,4 +30,4 @@ src/
 - **`Sidebar.jsx`** — Barra lateral con logo y navegación.
 - **`Services.jsx`** — Página principal que ensambla todos los componentes.
 - **`App.jsx`** — Componente raíz de la aplicación.
-- **`index.css`** — Estilos globales de la aplicación.
+- **`index.css`** — Estilos globales de la aplicación. .
